@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JulenissensGavelager.api/JulenissensGavelager.api.csproj" />
+  <Project Path="JulenissensGavelager.core/JulenissensGavelager.core.csproj" />
+  <Project Path="JulenissensGavelager.tests/JulenissensGavelager.tests.csproj" />
+</Solution>

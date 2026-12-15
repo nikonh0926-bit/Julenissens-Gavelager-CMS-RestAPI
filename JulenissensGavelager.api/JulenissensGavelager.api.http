@@ -1,0 +1,6 @@
+@JulenissensGavelager.api_HostAddress = http://localhost:5056
+
+GET {{JulenissensGavelager.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
