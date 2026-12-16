@@ -1,7 +1,7 @@
 using JulenissensGavelager.core.Model;
-using JulenissensGaveLager.core.Repository;
+using JulenissensGavelager.core.Repository;
 
-namespace JulenissensGaveLager.Service;
+namespace JulenissensGavelager.core.Service;
 
 public class GiftService(IGiftRepository repository)
 {

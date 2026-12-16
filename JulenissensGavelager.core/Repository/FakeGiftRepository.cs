@@ -1,6 +1,6 @@
 using JulenissensGavelager.core.Model;
 
-namespace JulenissensGaveLager.core.Repository;
+namespace JulenissensGavelager.core.Repository;
 
 public class FakeGiftRepository : IGiftRepository
 {
